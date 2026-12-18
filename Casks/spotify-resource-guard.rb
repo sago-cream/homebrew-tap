@@ -1,6 +1,6 @@
 cask "spotify-resource-guard" do
-  version "1.0.0"
-  sha256 "3b0b0da26dbd74f71d767c0f02fb57a7670d9d531d62a0ccbe1ac824822dd8f2"
+  version "1.1.0"
+  sha256 "3f579f78f6552ab82e509c29d39089819062679cb28416b989ccf0d215775550"
 
   url "https://github.com/sago-cream/spotify-resource-guard/releases/download/v#{version}/SpotifyResourceGuard-#{version}.dmg"
   name "Spotify Resource Guard"
