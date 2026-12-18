@@ -9,6 +9,7 @@ brew install --cask sago-cream/tap/airloom
 brew install --cask sago-cream/tap/comux
 brew install --cask sago-cream/tap/handytab
 brew install --cask sago-cream/tap/sago-drop
+brew install --cask sago-cream/tap/spotify-resource-guard
 ```
 
 ## Casks
@@ -17,3 +18,4 @@ brew install --cask sago-cream/tap/sago-drop
 - [Comux](https://github.com/sago-cream/comux) — Codex account limits in the macOS menu bar.
 - [HandyTab](https://github.com/sago-cream/handy-tab) — Open a favorite browser tab with a hand wave or trackpad tap.
 - [Sago Drop](https://github.com/sago-cream/sago-drop) — Upload files from the macOS menu bar.
+- [Spotify Resource Guard](https://github.com/sago-cream/spotify-resource-guard) — Quit paused Spotify when background CPU usage stays high.
