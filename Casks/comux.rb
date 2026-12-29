@@ -1,6 +1,6 @@
 cask "comux" do
-  version "0.7.4"
-  sha256 "6e4509dcbe395af88c9d786464a077a2745695280b26d8a79bafbe08b6e4cb6b"
+  version "0.7.5"
+  sha256 "ad30c3dfad1562eb2a8e2a7f1717f78813e5ee5aee01a42172f9941920090b19"
 
   url "https://github.com/sago-cream/comux/releases/download/v#{version}/comux-#{version}.zip"
   name "comux"
