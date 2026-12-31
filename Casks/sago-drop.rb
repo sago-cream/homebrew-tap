@@ -1,6 +1,6 @@
 cask "sago-drop" do
-  version "0.12.0"
-  sha256 "4ac105fd5f409efbdcd9ccc5e21a0d820c2b1038aad7fa190567405399645af4"
+  version "0.12.1"
+  sha256 "a7f67df7433fda5aa181a945556a95e29b5fceae988b6b969ee394446ede08d4"
 
   url "https://github.com/sago-cream/sago-drop/releases/download/v#{version}/Sago-Drop-#{version}.zip"
   name "Sago Drop"
