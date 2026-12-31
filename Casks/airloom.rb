@@ -1,6 +1,6 @@
 cask "airloom" do
-  version "1.0.3"
-  sha256 "0a00480cd1fcad3fbbbc32769f3574702ed9416be51c86869496fec1fd2e1efd"
+  version "1.0.4"
+  sha256 "c6de2ec5fcde2143c31a1ed3a2ec4e566403fe5be1a8dca48fc36145c8ad2bcc"
 
   url "https://github.com/sago-cream/Airloom/releases/download/v#{version}/Airloom-#{version}.zip"
   name "Airloom"
