@@ -1,6 +1,6 @@
 cask "handytab" do
-  version "0.1.4"
-  sha256 "cc671ebe4330b1410b2fd336d689b47781373571c0b8f0acd3d14da165ea8cba"
+  version "0.1.5"
+  sha256 "4f3b3b50d438bcea7e744ff854a6dc357567720858451808bf8acac2f6f3bbf3"
 
   url "https://github.com/sago-cream/handy-tab/releases/download/v#{version}/HandyTab-#{version}.zip"
   name "HandyTab"
